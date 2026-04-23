@@ -1,0 +1,1459 @@
+{
+  "model": "gpt2",
+  "model_key": "gpt2",
+  "language": "en",
+  "lang_name": "English",
+  "n_sentences": 1000,
+  "n_layers": 12,
+  "n_heads": 12,
+  "heads": {
+    "0_0": {
+      "layer": 0,
+      "head": 0,
+      "uas": 0.05673155923714872,
+      "tree_depth": 2.944,
+      "max_arity": 9.262,
+      "mean_arity": 5.376900360750361,
+      "dep_distance": 5.283335937458371,
+      "graph_density": 0.08871898379324608
+    },
+    "0_1": {
+      "layer": 0,
+      "head": 1,
+      "uas": 0.07800472986820084,
+      "tree_depth": 4.969,
+      "max_arity": 3.851,
+      "mean_arity": 1.9164015727736317,
+      "dep_distance": 3.7392116934900024,
+      "graph_density": 0.08871898379324608
+    },
+    "0_2": {
+      "layer": 0,
+      "head": 2,
+      "uas": 0.05171231491082314,
+      "tree_depth": 2.829,
+      "max_arity": 9.535,
+      "mean_arity": 5.573993709068709,
+      "dep_distance": 5.509097557079899,
+      "graph_density": 0.08871898379324608
+    },
+    "0_3": {
+      "layer": 0,
+      "head": 3,
+      "uas": 0.09234747493023801,
+      "tree_depth": 6.454,
+      "max_arity": 3.548,
+      "mean_arity": 1.699625568346828,
+      "dep_distance": 2.170618979138857,
+      "graph_density": 0.08871898379324608
+    },
+    "0_4": {
+      "layer": 0,
+      "head": 4,
+      "uas": 0.09249635478255684,
+      "tree_depth": 5.587,
+      "max_arity": 4.429,
+      "mean_arity": 2.1608488522227685,
+      "dep_distance": 2.5215654314398743,
+      "graph_density": 0.08871898379324608
+    },
+    "0_5": {
+      "layer": 0,
+      "head": 5,
+      "uas": 0.050567578010655284,
+      "tree_depth": 2.935,
+      "max_arity": 9.545,
+      "mean_arity": 4.991192460317461,
+      "dep_distance": 5.868826601239537,
+      "graph_density": 0.08871898379324608
+    },
+    "0_6": {
+      "layer": 0,
+      "head": 6,
+      "uas": 0.06569802479916552,
+      "tree_depth": 3.203,
+      "max_arity": 7.081,
+      "mean_arity": 4.3484968253968255,
+      "dep_distance": 4.2193246647076785,
+      "graph_density": 0.08871898379324608
+    },
+    "0_7": {
+      "layer": 0,
+      "head": 7,
+      "uas": 0.07157000150089504,
+      "tree_depth": 9.384,
+      "max_arity": 2.733,
+      "mean_arity": 1.4584037856971104,
+      "dep_distance": 1.4611671204320196,
+      "graph_density": 0.08871898379324608
+    },
+    "0_8": {
+      "layer": 0,
+      "head": 8,
+      "uas": 0.0521738957086524,
+      "tree_depth": 4.75,
+      "max_arity": 5.147,
+      "mean_arity": 2.683846300921301,
+      "dep_distance": 3.654820111500969,
+      "graph_density": 0.08871898379324608
+    },
+    "0_9": {
+      "layer": 0,
+      "head": 9,
+      "uas": 0.0479480100873397,
+      "tree_depth": 2.235,
+      "max_arity": 11.425,
+      "mean_arity": 9.74466746031746,
+      "dep_distance": 6.178061192140549,
+      "graph_density": 0.08871898379324608
+    },
+    "0_10": {
+      "layer": 0,
+      "head": 10,
+      "uas": 0.0494479557460447,
+      "tree_depth": 2.791,
+      "max_arity": 9.861,
+      "mean_arity": 5.907460518721044,
+      "dep_distance": 5.652226994389419,
+      "graph_density": 0.08871898379324608
+    },
+    "0_11": {
+      "layer": 0,
+      "head": 11,
+      "uas": 0.05378035406732621,
+      "tree_depth": 2.628,
+      "max_arity": 10.551,
+      "mean_arity": 7.352847619047619,
+      "dep_distance": 5.93796891314023,
+      "graph_density": 0.08871898379324608
+    },
+    "1_0": {
+      "layer": 1,
+      "head": 0,
+      "uas": 0.0773800730670691,
+      "tree_depth": 7.445,
+      "max_arity": 3.698,
+      "mean_arity": 1.786194757736991,
+      "dep_distance": 1.9017179627486827,
+      "graph_density": 0.08871898379324608
+    },
+    "1_1": {
+      "layer": 1,
+      "head": 1,
+      "uas": 0.06093725295469303,
+      "tree_depth": 4.954,
+      "max_arity": 6.375,
+      "mean_arity": 3.4287770083674496,
+      "dep_distance": 3.0083636747419598,
+      "graph_density": 0.08871898379324608
+    },
+    "1_2": {
+      "layer": 1,
+      "head": 2,
+      "uas": 0.058368179908592735,
+      "tree_depth": 4.45,
+      "max_arity": 6.86,
+      "mean_arity": 4.372544921663304,
+      "dep_distance": 3.2915986302076004,
+      "graph_density": 0.08871898379324608
+    },
+    "1_3": {
+      "layer": 1,
+      "head": 3,
+      "uas": 0.04688770345776417,
+      "tree_depth": 2.0,
+      "max_arity": 11.923,
+      "mean_arity": 11.923,
+      "dep_distance": 6.4615,
+      "graph_density": 0.08871898379324608
+    },
+    "1_4": {
+      "layer": 1,
+      "head": 4,
+      "uas": 0.04688770345776417,
+      "tree_depth": 2.0,
+      "max_arity": 11.923,
+      "mean_arity": 11.923,
+      "dep_distance": 6.4615,
+      "graph_density": 0.08871898379324608
+    },
+    "1_5": {
+      "layer": 1,
+      "head": 5,
+      "uas": 0.051924325277414356,
+      "tree_depth": 2.591,
+      "max_arity": 10.617,
+      "mean_arity": 6.896080927405928,
+      "dep_distance": 5.903414777393263,
+      "graph_density": 0.08871898379324608
+    },
+    "1_6": {
+      "layer": 1,
+      "head": 6,
+      "uas": 0.050848277577164876,
+      "tree_depth": 2.462,
+      "max_arity": 11.058,
+      "mean_arity": 7.91012619047619,
+      "dep_distance": 6.08104551336121,
+      "graph_density": 0.08871898379324608
+    },
+    "1_7": {
+      "layer": 1,
+      "head": 7,
+      "uas": 0.04745386836865525,
+      "tree_depth": 2.224,
+      "max_arity": 11.547,
+      "mean_arity": 9.898016666666667,
+      "dep_distance": 6.291005195927368,
+      "graph_density": 0.08871898379324608
+    },
+    "1_8": {
+      "layer": 1,
+      "head": 8,
+      "uas": 0.04688770345776417,
+      "tree_depth": 2.001,
+      "max_arity": 11.922,
+      "mean_arity": 11.91,
+      "dep_distance": 6.461,
+      "graph_density": 0.08871898379324608
+    },
+    "1_9": {
+      "layer": 1,
+      "head": 9,
+      "uas": 0.04688770345776417,
+      "tree_depth": 2.001,
+      "max_arity": 11.922,
+      "mean_arity": 11.91,
+      "dep_distance": 6.461230769230769,
+      "graph_density": 0.08871898379324608
+    },
+    "1_10": {
+      "layer": 1,
+      "head": 10,
+      "uas": 0.12056354090003568,
+      "tree_depth": 8.028,
+      "max_arity": 3.141,
+      "mean_arity": 1.6849181449484467,
+      "dep_distance": 1.583366756459861,
+      "graph_density": 0.08871898379324608
+    },
+    "1_11": {
+      "layer": 1,
+      "head": 11,
+      "uas": 0.053674362690596056,
+      "tree_depth": 2.785,
+      "max_arity": 9.798,
+      "mean_arity": 5.507063801549328,
+      "dep_distance": 5.527347237379592,
+      "graph_density": 0.08871898379324608
+    },
+    "2_0": {
+      "layer": 2,
+      "head": 0,
+      "uas": 0.05956285762895524,
+      "tree_depth": 3.967,
+      "max_arity": 6.729,
+      "mean_arity": 3.540025888000888,
+      "dep_distance": 3.4518570263860324,
+      "graph_density": 0.08871898379324608
+    },
+    "2_1": {
+      "layer": 2,
+      "head": 1,
+      "uas": 0.04688770345776417,
+      "tree_depth": 2.038,
+      "max_arity": 11.876,
+      "mean_arity": 11.568333333333332,
+      "dep_distance": 6.438752264688912,
+      "graph_density": 0.08871898379324608
+    },
+    "2_2": {
+      "layer": 2,
+      "head": 2,
+      "uas": 0.0785470953273502,
+      "tree_depth": 10.237,
+      "max_arity": 2.157,
+      "mean_arity": 1.2391228590111745,
+      "dep_distance": 1.3278400661622418,
+      "graph_density": 0.08871898379324608
+    },
+    "2_3": {
+      "layer": 2,
+      "head": 3,
+      "uas": 0.07198492187644609,
+      "tree_depth": 6.361,
+      "max_arity": 4.071,
+      "mean_arity": 2.1808337222933587,
+      "dep_distance": 2.0990627343214143,
+      "graph_density": 0.08871898379324608
+    },
+    "2_4": {
+      "layer": 2,
+      "head": 4,
+      "uas": 0.06650684655486361,
+      "tree_depth": 4.055,
+      "max_arity": 7.081,
+      "mean_arity": 2.7688513675866617,
+      "dep_distance": 3.8695262166260065,
+      "graph_density": 0.08871898379324608
+    },
+    "2_5": {
+      "layer": 2,
+      "head": 5,
+      "uas": 0.06847342785657475,
+      "tree_depth": 6.785,
+      "max_arity": 3.829,
+      "mean_arity": 2.0522503908887813,
+      "dep_distance": 1.9603536777030035,
+      "graph_density": 0.08871898379324608
+    },
+    "2_6": {
+      "layer": 2,
+      "head": 6,
+      "uas": 0.04757042832548903,
+      "tree_depth": 2.041,
+      "max_arity": 11.833,
+      "mean_arity": 11.581666666666667,
+      "dep_distance": 6.400070748576901,
+      "graph_density": 0.08871898379324608
+    },
+    "2_7": {
+      "layer": 2,
+      "head": 7,
+      "uas": 0.07209958169588944,
+      "tree_depth": 4.533,
+      "max_arity": 6.14,
+      "mean_arity": 3.1501307220557218,
+      "dep_distance": 3.2136449698195095,
+      "graph_density": 0.08871898379324608
+    },
+    "2_8": {
+      "layer": 2,
+      "head": 8,
+      "uas": 0.1028883223286758,
+      "tree_depth": 5.588,
+      "max_arity": 3.916,
+      "mean_arity": 2.203193727810717,
+      "dep_distance": 2.247722747357364,
+      "graph_density": 0.08871898379324608
+    },
+    "2_9": {
+      "layer": 2,
+      "head": 9,
+      "uas": 0.10811684620820713,
+      "tree_depth": 7.016,
+      "max_arity": 3.212,
+      "mean_arity": 1.9035131513094747,
+      "dep_distance": 1.782630307496651,
+      "graph_density": 0.08871898379324608
+    },
+    "2_10": {
+      "layer": 2,
+      "head": 10,
+      "uas": 0.062258772615228,
+      "tree_depth": 3.646,
+      "max_arity": 8.794,
+      "mean_arity": 5.803544395881895,
+      "dep_distance": 4.279460484553696,
+      "graph_density": 0.08871898379324608
+    },
+    "2_11": {
+      "layer": 2,
+      "head": 11,
+      "uas": 0.04688770345776417,
+      "tree_depth": 2.0,
+      "max_arity": 11.923,
+      "mean_arity": 11.923,
+      "dep_distance": 6.4615,
+      "graph_density": 0.08871898379324608
+    },
+    "3_0": {
+      "layer": 3,
+      "head": 0,
+      "uas": 0.047204851124911844,
+      "tree_depth": 2.049,
+      "max_arity": 11.859,
+      "mean_arity": 11.416057142857142,
+      "dep_distance": 6.43935554582633,
+      "graph_density": 0.08871898379324608
+    },
+    "3_1": {
+      "layer": 3,
+      "head": 1,
+      "uas": 0.04903810115065018,
+      "tree_depth": 2.369,
+      "max_arity": 11.063,
+      "mean_arity": 8.481566666666666,
+      "dep_distance": 6.022203979198453,
+      "graph_density": 0.08871898379324608
+    },
+    "3_2": {
+      "layer": 3,
+      "head": 2,
+      "uas": 0.07616816723178226,
+      "tree_depth": 7.607,
+      "max_arity": 2.762,
+      "mean_arity": 1.4888948505910715,
+      "dep_distance": 1.7592016994154465,
+      "graph_density": 0.08871898379324608
+    },
+    "3_3": {
+      "layer": 3,
+      "head": 3,
+      "uas": 0.06722102375953165,
+      "tree_depth": 3.461,
+      "max_arity": 8.437,
+      "mean_arity": 3.1861453796203794,
+      "dep_distance": 4.729465205584136,
+      "graph_density": 0.08871898379324608
+    },
+    "3_4": {
+      "layer": 3,
+      "head": 4,
+      "uas": 0.04688770345776417,
+      "tree_depth": 2.003,
+      "max_arity": 11.919,
+      "mean_arity": 11.8925,
+      "dep_distance": 6.459666751012146,
+      "graph_density": 0.08871898379324608
+    },
+    "3_5": {
+      "layer": 3,
+      "head": 5,
+      "uas": 0.047139069333267974,
+      "tree_depth": 2.052,
+      "max_arity": 11.861,
+      "mean_arity": 11.436166666666667,
+      "dep_distance": 6.447581226653936,
+      "graph_density": 0.08871898379324608
+    },
+    "3_6": {
+      "layer": 3,
+      "head": 6,
+      "uas": 0.06579342163188368,
+      "tree_depth": 4.716,
+      "max_arity": 4.814,
+      "mean_arity": 2.194113868076368,
+      "dep_distance": 2.8451678285580737,
+      "graph_density": 0.08871898379324608
+    },
+    "3_7": {
+      "layer": 3,
+      "head": 7,
+      "uas": 0.08448720120495404,
+      "tree_depth": 5.554,
+      "max_arity": 4.548,
+      "mean_arity": 1.846794149684165,
+      "dep_distance": 2.6615711922415493,
+      "graph_density": 0.08871898379324608
+    },
+    "3_8": {
+      "layer": 3,
+      "head": 8,
+      "uas": 0.0724209405195382,
+      "tree_depth": 4.515,
+      "max_arity": 4.961,
+      "mean_arity": 2.358850595238095,
+      "dep_distance": 2.8653236071387695,
+      "graph_density": 0.08871898379324608
+    },
+    "3_9": {
+      "layer": 3,
+      "head": 9,
+      "uas": 0.08291627122854624,
+      "tree_depth": 3.343,
+      "max_arity": 8.264,
+      "mean_arity": 4.016280952380953,
+      "dep_distance": 4.883396606360428,
+      "graph_density": 0.08871898379324608
+    },
+    "3_10": {
+      "layer": 3,
+      "head": 10,
+      "uas": 0.04688770345776417,
+      "tree_depth": 2.001,
+      "max_arity": 11.922,
+      "mean_arity": 11.9125,
+      "dep_distance": 6.461023809523809,
+      "graph_density": 0.08871898379324608
+    },
+    "3_11": {
+      "layer": 3,
+      "head": 11,
+      "uas": 0.0721699494199193,
+      "tree_depth": 3.851,
+      "max_arity": 6.532,
+      "mean_arity": 2.933564438339438,
+      "dep_distance": 3.9236075663414005,
+      "graph_density": 0.08871898379324608
+    },
+    "4_0": {
+      "layer": 4,
+      "head": 0,
+      "uas": 0.08224534669720517,
+      "tree_depth": 3.647,
+      "max_arity": 6.77,
+      "mean_arity": 3.4147002386502385,
+      "dep_distance": 3.947667122087288,
+      "graph_density": 0.08871898379324608
+    },
+    "4_1": {
+      "layer": 4,
+      "head": 1,
+      "uas": 0.0621997589393023,
+      "tree_depth": 3.441,
+      "max_arity": 7.833,
+      "mean_arity": 3.9269322510822513,
+      "dep_distance": 4.408767720949379,
+      "graph_density": 0.08871898379324608
+    },
+    "4_2": {
+      "layer": 4,
+      "head": 2,
+      "uas": 0.04688770345776417,
+      "tree_depth": 2.007,
+      "max_arity": 11.915,
+      "mean_arity": 11.8565,
+      "dep_distance": 6.457124852797267,
+      "graph_density": 0.08871898379324608
+    },
+    "4_3": {
+      "layer": 4,
+      "head": 3,
+      "uas": 0.05960537334299629,
+      "tree_depth": 3.28,
+      "max_arity": 7.706,
+      "mean_arity": 3.5577210678210682,
+      "dep_distance": 4.614568543865192,
+      "graph_density": 0.08871898379324608
+    },
+    "4_4": {
+      "layer": 4,
+      "head": 4,
+      "uas": 0.04707414603479498,
+      "tree_depth": 2.032,
+      "max_arity": 11.888,
+      "mean_arity": 11.6465,
+      "dep_distance": 6.441889748836663,
+      "graph_density": 0.08871898379324608
+    },
+    "4_5": {
+      "layer": 4,
+      "head": 5,
+      "uas": 0.05262033407333682,
+      "tree_depth": 2.8,
+      "max_arity": 10.078,
+      "mean_arity": 5.752470634920635,
+      "dep_distance": 5.541218891716416,
+      "graph_density": 0.08871898379324608
+    },
+    "4_6": {
+      "layer": 4,
+      "head": 6,
+      "uas": 0.0466912748863356,
+      "tree_depth": 2.046,
+      "max_arity": 11.873,
+      "mean_arity": 11.532833333333334,
+      "dep_distance": 6.439097880427986,
+      "graph_density": 0.08871898379324608
+    },
+    "4_7": {
+      "layer": 4,
+      "head": 7,
+      "uas": 0.059868487442359765,
+      "tree_depth": 3.59,
+      "max_arity": 8.816,
+      "mean_arity": 3.9614441243397125,
+      "dep_distance": 4.641125120172714,
+      "graph_density": 0.08871898379324608
+    },
+    "4_8": {
+      "layer": 4,
+      "head": 8,
+      "uas": 0.04688770345776417,
+      "tree_depth": 2.034,
+      "max_arity": 11.884,
+      "mean_arity": 11.6505,
+      "dep_distance": 6.447277267973646,
+      "graph_density": 0.08871898379324608
+    },
+    "4_9": {
+      "layer": 4,
+      "head": 9,
+      "uas": 0.06155073510069958,
+      "tree_depth": 3.078,
+      "max_arity": 9.515,
+      "mean_arity": 5.228531746031746,
+      "dep_distance": 5.5188179265310024,
+      "graph_density": 0.08871898379324608
+    },
+    "4_10": {
+      "layer": 4,
+      "head": 10,
+      "uas": 0.04688770345776417,
+      "tree_depth": 2.003,
+      "max_arity": 11.92,
+      "mean_arity": 11.891,
+      "dep_distance": 6.460185714285714,
+      "graph_density": 0.08871898379324608
+    },
+    "4_11": {
+      "layer": 4,
+      "head": 11,
+      "uas": 0.07479363993068767,
+      "tree_depth": 12.067,
+      "max_arity": 1.229,
+      "mean_arity": 1.0234389824084995,
+      "dep_distance": 1.0969072093999293,
+      "graph_density": 0.08871898379324608
+    },
+    "5_0": {
+      "layer": 5,
+      "head": 0,
+      "uas": 0.047084846314907024,
+      "tree_depth": 2.108,
+      "max_arity": 11.772,
+      "mean_arity": 10.916666666666668,
+      "dep_distance": 6.3835646461811555,
+      "graph_density": 0.08871898379324608
+    },
+    "5_1": {
+      "layer": 5,
+      "head": 1,
+      "uas": 0.04692770345776417,
+      "tree_depth": 2.016,
+      "max_arity": 11.894,
+      "mean_arity": 11.7966875,
+      "dep_distance": 6.4500770767731295,
+      "graph_density": 0.08871898379324608
+    },
+    "5_2": {
+      "layer": 5,
+      "head": 2,
+      "uas": 0.04917042259541485,
+      "tree_depth": 3.088,
+      "max_arity": 9.37,
+      "mean_arity": 4.634506349206349,
+      "dep_distance": 5.398870493547773,
+      "graph_density": 0.08871898379324608
+    },
+    "5_3": {
+      "layer": 5,
+      "head": 3,
+      "uas": 0.05367325343618425,
+      "tree_depth": 2.831,
+      "max_arity": 9.788,
+      "mean_arity": 6.148663095238096,
+      "dep_distance": 5.60077501730351,
+      "graph_density": 0.08871898379324608
+    },
+    "5_4": {
+      "layer": 5,
+      "head": 4,
+      "uas": 0.060854067052107094,
+      "tree_depth": 3.261,
+      "max_arity": 9.145,
+      "mean_arity": 4.345960353535354,
+      "dep_distance": 5.054703181136098,
+      "graph_density": 0.08871898379324608
+    },
+    "5_5": {
+      "layer": 5,
+      "head": 5,
+      "uas": 0.04663325901331973,
+      "tree_depth": 2.106,
+      "max_arity": 11.775,
+      "mean_arity": 10.918178571428573,
+      "dep_distance": 6.403595534621645,
+      "graph_density": 0.08871898379324608
+    },
+    "5_6": {
+      "layer": 5,
+      "head": 6,
+      "uas": 0.05040236090581737,
+      "tree_depth": 2.899,
+      "max_arity": 10.485,
+      "mean_arity": 5.914630158730159,
+      "dep_distance": 5.70894428186653,
+      "graph_density": 0.08871898379324608
+    },
+    "5_7": {
+      "layer": 5,
+      "head": 7,
+      "uas": 0.05576916128920665,
+      "tree_depth": 2.662,
+      "max_arity": 10.519,
+      "mean_arity": 6.431434523809525,
+      "dep_distance": 5.803084656250463,
+      "graph_density": 0.08871898379324608
+    },
+    "5_8": {
+      "layer": 5,
+      "head": 8,
+      "uas": 0.04697259356765427,
+      "tree_depth": 2.161,
+      "max_arity": 11.707,
+      "mean_arity": 10.486547619047618,
+      "dep_distance": 6.360392449843935,
+      "graph_density": 0.08871898379324608
+    },
+    "5_9": {
+      "layer": 5,
+      "head": 9,
+      "uas": 0.04688770345776417,
+      "tree_depth": 2.0,
+      "max_arity": 11.923,
+      "mean_arity": 11.923,
+      "dep_distance": 6.4615,
+      "graph_density": 0.08871898379324608
+    },
+    "5_10": {
+      "layer": 5,
+      "head": 10,
+      "uas": 0.04842520375178635,
+      "tree_depth": 2.397,
+      "max_arity": 11.235,
+      "mean_arity": 8.539452380952381,
+      "dep_distance": 6.16266774483931,
+      "graph_density": 0.08871898379324608
+    },
+    "5_11": {
+      "layer": 5,
+      "head": 11,
+      "uas": 0.04688770345776417,
+      "tree_depth": 2.004,
+      "max_arity": 11.919,
+      "mean_arity": 11.877,
+      "dep_distance": 6.458869017094017,
+      "graph_density": 0.08871898379324608
+    },
+    "6_0": {
+      "layer": 6,
+      "head": 0,
+      "uas": 0.06005916823360125,
+      "tree_depth": 3.761,
+      "max_arity": 7.229,
+      "mean_arity": 3.2373637418137418,
+      "dep_distance": 4.226391429810724,
+      "graph_density": 0.08871898379324608
+    },
+    "6_1": {
+      "layer": 6,
+      "head": 1,
+      "uas": 0.0486668722108199,
+      "tree_depth": 2.443,
+      "max_arity": 11.191,
+      "mean_arity": 8.38699761904762,
+      "dep_distance": 6.093060201611402,
+      "graph_density": 0.08871898379324608
+    },
+    "6_2": {
+      "layer": 6,
+      "head": 2,
+      "uas": 0.04688770345776417,
+      "tree_depth": 2.0,
+      "max_arity": 11.923,
+      "mean_arity": 11.923,
+      "dep_distance": 6.4615,
+      "graph_density": 0.08871898379324608
+    },
+    "6_3": {
+      "layer": 6,
+      "head": 3,
+      "uas": 0.04701054271282959,
+      "tree_depth": 2.134,
+      "max_arity": 11.727,
+      "mean_arity": 10.666783333333333,
+      "dep_distance": 6.401165542154269,
+      "graph_density": 0.08871898379324608
+    },
+    "6_4": {
+      "layer": 6,
+      "head": 4,
+      "uas": 0.04687872950687845,
+      "tree_depth": 2.212,
+      "max_arity": 11.579,
+      "mean_arity": 10.023383333333335,
+      "dep_distance": 6.326439426819492,
+      "graph_density": 0.08871898379324608
+    },
+    "6_5": {
+      "layer": 6,
+      "head": 5,
+      "uas": 0.046961777531838236,
+      "tree_depth": 2.006,
+      "max_arity": 11.916,
+      "mean_arity": 11.852666666666668,
+      "dep_distance": 6.456825972590627,
+      "graph_density": 0.08871898379324608
+    },
+    "6_6": {
+      "layer": 6,
+      "head": 6,
+      "uas": 0.04688770345776417,
+      "tree_depth": 2.0,
+      "max_arity": 11.923,
+      "mean_arity": 11.923,
+      "dep_distance": 6.4615,
+      "graph_density": 0.08871898379324608
+    },
+    "6_7": {
+      "layer": 6,
+      "head": 7,
+      "uas": 0.047478569690613356,
+      "tree_depth": 2.378,
+      "max_arity": 11.265,
+      "mean_arity": 8.567549999999999,
+      "dep_distance": 6.131405337297753,
+      "graph_density": 0.08871898379324608
+    },
+    "6_8": {
+      "layer": 6,
+      "head": 8,
+      "uas": 0.06394420988380851,
+      "tree_depth": 3.577,
+      "max_arity": 8.508,
+      "mean_arity": 3.5629776334776335,
+      "dep_distance": 4.653792443567536,
+      "graph_density": 0.08871898379324608
+    },
+    "6_9": {
+      "layer": 6,
+      "head": 9,
+      "uas": 0.04700913202919274,
+      "tree_depth": 2.052,
+      "max_arity": 11.855,
+      "mean_arity": 11.46525,
+      "dep_distance": 6.4339738161541815,
+      "graph_density": 0.08871898379324608
+    },
+    "6_10": {
+      "layer": 6,
+      "head": 10,
+      "uas": 0.04688770345776417,
+      "tree_depth": 2.002,
+      "max_arity": 11.918,
+      "mean_arity": 11.892,
+      "dep_distance": 6.459896011396011,
+      "graph_density": 0.08871898379324608
+    },
+    "6_11": {
+      "layer": 6,
+      "head": 11,
+      "uas": 0.059582116336707146,
+      "tree_depth": 3.104,
+      "max_arity": 9.369,
+      "mean_arity": 5.10856355033855,
+      "dep_distance": 5.219066720177013,
+      "graph_density": 0.08871898379324608
+    },
+    "7_0": {
+      "layer": 7,
+      "head": 0,
+      "uas": 0.055681827956033984,
+      "tree_depth": 3.577,
+      "max_arity": 8.646,
+      "mean_arity": 3.708326909201909,
+      "dep_distance": 4.736292594928959,
+      "graph_density": 0.08871898379324608
+    },
+    "7_1": {
+      "layer": 7,
+      "head": 1,
+      "uas": 0.04688770345776417,
+      "tree_depth": 2.022,
+      "max_arity": 11.901,
+      "mean_arity": 11.708833333333333,
+      "dep_distance": 6.450434442320379,
+      "graph_density": 0.08871898379324608
+    },
+    "7_2": {
+      "layer": 7,
+      "head": 2,
+      "uas": 0.04688770345776417,
+      "tree_depth": 2.003,
+      "max_arity": 11.916,
+      "mean_arity": 11.88475,
+      "dep_distance": 6.4596121693121695,
+      "graph_density": 0.08871898379324608
+    },
+    "7_3": {
+      "layer": 7,
+      "head": 3,
+      "uas": 0.04763121708231975,
+      "tree_depth": 2.151,
+      "max_arity": 11.735,
+      "mean_arity": 10.477333333333332,
+      "dep_distance": 6.3561389974202225,
+      "graph_density": 0.08871898379324608
+    },
+    "7_4": {
+      "layer": 7,
+      "head": 4,
+      "uas": 0.048533390523585754,
+      "tree_depth": 2.295,
+      "max_arity": 11.526,
+      "mean_arity": 9.300916666666666,
+      "dep_distance": 6.280811766378565,
+      "graph_density": 0.08871898379324608
+    },
+    "7_5": {
+      "layer": 7,
+      "head": 5,
+      "uas": 0.04765183140779476,
+      "tree_depth": 2.201,
+      "max_arity": 11.631,
+      "mean_arity": 10.0035,
+      "dep_distance": 6.325385352733499,
+      "graph_density": 0.08871898379324608
+    },
+    "7_6": {
+      "layer": 7,
+      "head": 6,
+      "uas": 0.04688770345776417,
+      "tree_depth": 2.0,
+      "max_arity": 11.923,
+      "mean_arity": 11.923,
+      "dep_distance": 6.4615,
+      "graph_density": 0.08871898379324608
+    },
+    "7_7": {
+      "layer": 7,
+      "head": 7,
+      "uas": 0.04672218621638485,
+      "tree_depth": 2.053,
+      "max_arity": 11.838,
+      "mean_arity": 11.415273809523809,
+      "dep_distance": 6.418238328907338,
+      "graph_density": 0.08871898379324608
+    },
+    "7_8": {
+      "layer": 7,
+      "head": 8,
+      "uas": 0.05917197797682475,
+      "tree_depth": 3.065,
+      "max_arity": 9.41,
+      "mean_arity": 4.968955952380952,
+      "dep_distance": 5.239662614047238,
+      "graph_density": 0.08871898379324608
+    },
+    "7_9": {
+      "layer": 7,
+      "head": 9,
+      "uas": 0.04804387268680091,
+      "tree_depth": 2.349,
+      "max_arity": 11.247,
+      "mean_arity": 8.890159523809523,
+      "dep_distance": 6.1079683467963495,
+      "graph_density": 0.08871898379324608
+    },
+    "7_10": {
+      "layer": 7,
+      "head": 10,
+      "uas": 0.04688770345776417,
+      "tree_depth": 2.036,
+      "max_arity": 11.87,
+      "mean_arity": 11.570287878787878,
+      "dep_distance": 6.442123683766342,
+      "graph_density": 0.08871898379324608
+    },
+    "7_11": {
+      "layer": 7,
+      "head": 11,
+      "uas": 0.0470629951352337,
+      "tree_depth": 2.035,
+      "max_arity": 11.87,
+      "mean_arity": 11.589873809523809,
+      "dep_distance": 6.434532628355734,
+      "graph_density": 0.08871898379324608
+    },
+    "8_0": {
+      "layer": 8,
+      "head": 0,
+      "uas": 0.04688770345776417,
+      "tree_depth": 2.002,
+      "max_arity": 11.921,
+      "mean_arity": 11.901,
+      "dep_distance": 6.460053376906318,
+      "graph_density": 0.08871898379324608
+    },
+    "8_1": {
+      "layer": 8,
+      "head": 1,
+      "uas": 0.04715020345776416,
+      "tree_depth": 2.062,
+      "max_arity": 11.835,
+      "mean_arity": 11.366041666666668,
+      "dep_distance": 6.427706177861337,
+      "graph_density": 0.08871898379324608
+    },
+    "8_2": {
+      "layer": 8,
+      "head": 2,
+      "uas": 0.046836554032476815,
+      "tree_depth": 2.131,
+      "max_arity": 11.708,
+      "mean_arity": 10.633916666666666,
+      "dep_distance": 6.367291699616811,
+      "graph_density": 0.08871898379324608
+    },
+    "8_3": {
+      "layer": 8,
+      "head": 3,
+      "uas": 0.0468386293836901,
+      "tree_depth": 2.069,
+      "max_arity": 11.829,
+      "mean_arity": 11.248,
+      "dep_distance": 6.420150795217801,
+      "graph_density": 0.08871898379324608
+    },
+    "8_4": {
+      "layer": 8,
+      "head": 4,
+      "uas": 0.057735598771161176,
+      "tree_depth": 2.628,
+      "max_arity": 10.667,
+      "mean_arity": 6.755002380952381,
+      "dep_distance": 5.87730329019373,
+      "graph_density": 0.08871898379324608
+    },
+    "8_5": {
+      "layer": 8,
+      "head": 5,
+      "uas": 0.05290018790568597,
+      "tree_depth": 2.806,
+      "max_arity": 10.041,
+      "mean_arity": 6.137322835497835,
+      "dep_distance": 5.494410217389092,
+      "graph_density": 0.08871898379324608
+    },
+    "8_6": {
+      "layer": 8,
+      "head": 6,
+      "uas": 0.04775807777609221,
+      "tree_depth": 2.321,
+      "max_arity": 11.473,
+      "mean_arity": 9.406990476190476,
+      "dep_distance": 6.240940942635019,
+      "graph_density": 0.08871898379324608
+    },
+    "8_7": {
+      "layer": 8,
+      "head": 7,
+      "uas": 0.057462262816474374,
+      "tree_depth": 3.385,
+      "max_arity": 8.578,
+      "mean_arity": 3.863598484848485,
+      "dep_distance": 4.657790902805583,
+      "graph_density": 0.08871898379324608
+    },
+    "8_8": {
+      "layer": 8,
+      "head": 8,
+      "uas": 0.04825116555025549,
+      "tree_depth": 2.433,
+      "max_arity": 10.938,
+      "mean_arity": 8.0413,
+      "dep_distance": 6.01523344057173,
+      "graph_density": 0.08871898379324608
+    },
+    "8_9": {
+      "layer": 8,
+      "head": 9,
+      "uas": 0.04693118171863374,
+      "tree_depth": 2.049,
+      "max_arity": 11.868,
+      "mean_arity": 11.549833333333334,
+      "dep_distance": 6.435219276471782,
+      "graph_density": 0.08871898379324608
+    },
+    "8_10": {
+      "layer": 8,
+      "head": 10,
+      "uas": 0.046746526987175935,
+      "tree_depth": 2.019,
+      "max_arity": 11.904,
+      "mean_arity": 11.756,
+      "dep_distance": 6.451543279319865,
+      "graph_density": 0.08871898379324608
+    },
+    "8_11": {
+      "layer": 8,
+      "head": 11,
+      "uas": 0.04681270345776417,
+      "tree_depth": 2.038,
+      "max_arity": 11.867,
+      "mean_arity": 11.529083333333332,
+      "dep_distance": 6.439906368821988,
+      "graph_density": 0.08871898379324608
+    },
+    "9_0": {
+      "layer": 9,
+      "head": 0,
+      "uas": 0.048198012986780794,
+      "tree_depth": 2.302,
+      "max_arity": 11.317,
+      "mean_arity": 9.34775,
+      "dep_distance": 6.209789767891199,
+      "graph_density": 0.08871898379324608
+    },
+    "9_1": {
+      "layer": 9,
+      "head": 1,
+      "uas": 0.04699325901331973,
+      "tree_depth": 2.021,
+      "max_arity": 11.897,
+      "mean_arity": 11.726333333333335,
+      "dep_distance": 6.450654727658934,
+      "graph_density": 0.08871898379324608
+    },
+    "9_2": {
+      "layer": 9,
+      "head": 2,
+      "uas": 0.04723888258112115,
+      "tree_depth": 2.187,
+      "max_arity": 11.571,
+      "mean_arity": 10.102,
+      "dep_distance": 6.309398739372358,
+      "graph_density": 0.08871898379324608
+    },
+    "9_3": {
+      "layer": 9,
+      "head": 3,
+      "uas": 0.054258510051959176,
+      "tree_depth": 3.437,
+      "max_arity": 8.758,
+      "mean_arity": 3.8657543484293484,
+      "dep_distance": 4.832145536741975,
+      "graph_density": 0.08871898379324608
+    },
+    "9_4": {
+      "layer": 9,
+      "head": 4,
+      "uas": 0.04688770345776417,
+      "tree_depth": 2.002,
+      "max_arity": 11.921,
+      "mean_arity": 11.901,
+      "dep_distance": 6.461401785714286,
+      "graph_density": 0.08871898379324608
+    },
+    "9_5": {
+      "layer": 9,
+      "head": 5,
+      "uas": 0.04695020345776417,
+      "tree_depth": 2.019,
+      "max_arity": 11.903,
+      "mean_arity": 11.724,
+      "dep_distance": 6.450305268026943,
+      "graph_density": 0.08871898379324608
+    },
+    "9_6": {
+      "layer": 9,
+      "head": 6,
+      "uas": 0.04688770345776417,
+      "tree_depth": 2.007,
+      "max_arity": 11.912,
+      "mean_arity": 11.8515,
+      "dep_distance": 6.458019510337157,
+      "graph_density": 0.08871898379324608
+    },
+    "9_7": {
+      "layer": 9,
+      "head": 7,
+      "uas": 0.04690149781058776,
+      "tree_depth": 2.096,
+      "max_arity": 11.793,
+      "mean_arity": 10.9915,
+      "dep_distance": 6.3989069874481626,
+      "graph_density": 0.08871898379324608
+    },
+    "9_8": {
+      "layer": 9,
+      "head": 8,
+      "uas": 0.0469070017033782,
+      "tree_depth": 2.111,
+      "max_arity": 11.615,
+      "mean_arity": 10.739916666666668,
+      "dep_distance": 6.352372132616114,
+      "graph_density": 0.08871898379324608
+    },
+    "9_9": {
+      "layer": 9,
+      "head": 9,
+      "uas": 0.04692937012443084,
+      "tree_depth": 2.007,
+      "max_arity": 11.914,
+      "mean_arity": 11.844,
+      "dep_distance": 6.458748535763752,
+      "graph_density": 0.08871898379324608
+    },
+    "9_10": {
+      "layer": 9,
+      "head": 10,
+      "uas": 0.06157095280741516,
+      "tree_depth": 2.729,
+      "max_arity": 10.522,
+      "mean_arity": 6.040426984126984,
+      "dep_distance": 5.722618753196363,
+      "graph_density": 0.08871898379324608
+    },
+    "9_11": {
+      "layer": 9,
+      "head": 11,
+      "uas": 0.04688770345776417,
+      "tree_depth": 2.022,
+      "max_arity": 11.896,
+      "mean_arity": 11.721166666666665,
+      "dep_distance": 6.447407717437493,
+      "graph_density": 0.08871898379324608
+    },
+    "10_0": {
+      "layer": 10,
+      "head": 0,
+      "uas": 0.047016829866781885,
+      "tree_depth": 2.083,
+      "max_arity": 11.773,
+      "mean_arity": 11.075416666666666,
+      "dep_distance": 6.413484366348051,
+      "graph_density": 0.08871898379324608
+    },
+    "10_1": {
+      "layer": 10,
+      "head": 1,
+      "uas": 0.0470146875847483,
+      "tree_depth": 2.022,
+      "max_arity": 11.888,
+      "mean_arity": 11.720333333333333,
+      "dep_distance": 6.4491441143887,
+      "graph_density": 0.08871898379324608
+    },
+    "10_2": {
+      "layer": 10,
+      "head": 2,
+      "uas": 0.04693770345776417,
+      "tree_depth": 2.026,
+      "max_arity": 11.885,
+      "mean_arity": 11.683833333333334,
+      "dep_distance": 6.446447349678298,
+      "graph_density": 0.08871898379324608
+    },
+    "10_3": {
+      "layer": 10,
+      "head": 3,
+      "uas": 0.047114515051967065,
+      "tree_depth": 2.052,
+      "max_arity": 11.843,
+      "mean_arity": 11.400416666666668,
+      "dep_distance": 6.43062184669801,
+      "graph_density": 0.08871898379324608
+    },
+    "10_4": {
+      "layer": 10,
+      "head": 4,
+      "uas": 0.04755810589514957,
+      "tree_depth": 2.123,
+      "max_arity": 11.754,
+      "mean_arity": 10.898200000000001,
+      "dep_distance": 6.380506801583142,
+      "graph_density": 0.08871898379324608
+    },
+    "10_5": {
+      "layer": 10,
+      "head": 5,
+      "uas": 0.05522563643087569,
+      "tree_depth": 2.498,
+      "max_arity": 11.159,
+      "mean_arity": 7.7616000000000005,
+      "dep_distance": 6.122073346315848,
+      "graph_density": 0.08871898379324608
+    },
+    "10_6": {
+      "layer": 10,
+      "head": 6,
+      "uas": 0.046973668370044866,
+      "tree_depth": 2.02,
+      "max_arity": 11.889,
+      "mean_arity": 11.695833333333333,
+      "dep_distance": 6.451389418655888,
+      "graph_density": 0.08871898379324608
+    },
+    "10_7": {
+      "layer": 10,
+      "head": 7,
+      "uas": 0.047293437323951755,
+      "tree_depth": 2.273,
+      "max_arity": 11.489,
+      "mean_arity": 9.45575,
+      "dep_distance": 6.2696596391118495,
+      "graph_density": 0.08871898379324608
+    },
+    "10_8": {
+      "layer": 10,
+      "head": 8,
+      "uas": 0.04688770345776417,
+      "tree_depth": 2.007,
+      "max_arity": 11.914,
+      "mean_arity": 11.8485,
+      "dep_distance": 6.458525396825396,
+      "graph_density": 0.08871898379324608
+    },
+    "10_9": {
+      "layer": 10,
+      "head": 9,
+      "uas": 0.06303067285138537,
+      "tree_depth": 2.707,
+      "max_arity": 10.765,
+      "mean_arity": 6.40832619047619,
+      "dep_distance": 5.854562645746811,
+      "graph_density": 0.08871898379324608
+    },
+    "10_10": {
+      "layer": 10,
+      "head": 10,
+      "uas": 0.04705066642072713,
+      "tree_depth": 2.018,
+      "max_arity": 11.898,
+      "mean_arity": 11.7605,
+      "dep_distance": 6.45081456278593,
+      "graph_density": 0.08871898379324608
+    },
+    "10_11": {
+      "layer": 10,
+      "head": 11,
+      "uas": 0.04905862436670999,
+      "tree_depth": 2.593,
+      "max_arity": 10.972,
+      "mean_arity": 7.3785750000000005,
+      "dep_distance": 5.966853320480944,
+      "graph_density": 0.08871898379324608
+    },
+    "11_0": {
+      "layer": 11,
+      "head": 0,
+      "uas": 0.05276830354329085,
+      "tree_depth": 3.455,
+      "max_arity": 7.728,
+      "mean_arity": 3.801036507936508,
+      "dep_distance": 5.329222545801647,
+      "graph_density": 0.08871898379324608
+    },
+    "11_1": {
+      "layer": 11,
+      "head": 1,
+      "uas": 0.046888934984857765,
+      "tree_depth": 2.013,
+      "max_arity": 11.904,
+      "mean_arity": 11.783333333333331,
+      "dep_distance": 6.450821540958201,
+      "graph_density": 0.08871898379324608
+    },
+    "11_2": {
+      "layer": 11,
+      "head": 2,
+      "uas": 0.04688770345776417,
+      "tree_depth": 2.004,
+      "max_arity": 11.918,
+      "mean_arity": 11.8775,
+      "dep_distance": 6.46011015037594,
+      "graph_density": 0.08871898379324608
+    },
+    "11_3": {
+      "layer": 11,
+      "head": 3,
+      "uas": 0.04930796274328227,
+      "tree_depth": 2.435,
+      "max_arity": 11.202,
+      "mean_arity": 8.335600000000001,
+      "dep_distance": 6.105960557167599,
+      "graph_density": 0.08871898379324608
+    },
+    "11_4": {
+      "layer": 11,
+      "head": 4,
+      "uas": 0.04688770345776417,
+      "tree_depth": 2.025,
+      "max_arity": 11.882,
+      "mean_arity": 11.654,
+      "dep_distance": 6.447390778188337,
+      "graph_density": 0.08871898379324608
+    },
+    "11_5": {
+      "layer": 11,
+      "head": 5,
+      "uas": 0.046959223253421896,
+      "tree_depth": 2.013,
+      "max_arity": 11.903,
+      "mean_arity": 11.774833333333333,
+      "dep_distance": 6.452872305402828,
+      "graph_density": 0.08871898379324608
+    },
+    "11_6": {
+      "layer": 11,
+      "head": 6,
+      "uas": 0.04688770345776417,
+      "tree_depth": 2.002,
+      "max_arity": 11.919,
+      "mean_arity": 11.9035,
+      "dep_distance": 6.459021390374332,
+      "graph_density": 0.08871898379324608
+    },
+    "11_7": {
+      "layer": 11,
+      "head": 7,
+      "uas": 0.04688770345776417,
+      "tree_depth": 2.031,
+      "max_arity": 11.882,
+      "mean_arity": 11.612833333333334,
+      "dep_distance": 6.443340355270231,
+      "graph_density": 0.08871898379324608
+    },
+    "11_8": {
+      "layer": 11,
+      "head": 8,
+      "uas": 0.09261462014724546,
+      "tree_depth": 6.0,
+      "max_arity": 3.727,
+      "mean_arity": 1.7468008572825524,
+      "dep_distance": 2.5960390673984763,
+      "graph_density": 0.08871898379324608
+    },
+    "11_9": {
+      "layer": 11,
+      "head": 9,
+      "uas": 0.04688770345776417,
+      "tree_depth": 2.003,
+      "max_arity": 11.914,
+      "mean_arity": 11.889899999999999,
+      "dep_distance": 6.459583735909823,
+      "graph_density": 0.08871898379324608
+    },
+    "11_10": {
+      "layer": 11,
+      "head": 10,
+      "uas": 0.04999597126943168,
+      "tree_depth": 2.298,
+      "max_arity": 11.415,
+      "mean_arity": 9.1314,
+      "dep_distance": 6.2103615513449055,
+      "graph_density": 0.08871898379324608
+    },
+    "11_11": {
+      "layer": 11,
+      "head": 11,
+      "uas": 0.05223612202650501,
+      "tree_depth": 2.35,
+      "max_arity": 11.334,
+      "mean_arity": 8.780316666666668,
+      "dep_distance": 6.175333067747688,
+      "graph_density": 0.08871898379324608
+    }
+  },
+  "summary": {
+    "best_head": "1_10",
+    "best_uas": 0.12056354090003568,
+    "mean_uas_all_heads": 0.05513816797280608,
+    "mean_depth_all_heads": 3.0304583333333333,
+    "mean_arity_all_heads": 9.907881944444446,
+    "mean_dist_all_heads": 5.451959520727605
+  }
+}
